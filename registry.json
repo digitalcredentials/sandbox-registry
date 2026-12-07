@@ -1,7 +1,7 @@
 {
   "meta": {
     "created": "2022-10-27T17:57:31+00:00",
-    "updated": "2026-11-27T00:00:00+00:00"
+    "updated": "2026-12-07T00:00:00+00:00"
   },
   "registry": {
     "did:web:digitalcredentials.github.io:vc-test-fixtures:dids:legacy": {
@@ -209,6 +209,11 @@
       "name": "Northern College of Trades",
       "location": "Northern Poal, WO",
       "url": "https://college.lcw-sandbox.org"
+    },
+    "did:key:z6MknF4xu487cTVstbMqJaqmu8QtvkZjKFabcxB3vuT6j2Na": {
+      "name": "Great Eastern Electric",
+      "location": "Northern Poal, WO",
+      "url": "https://lcw-sandbox.org"
     }
   }
 }
