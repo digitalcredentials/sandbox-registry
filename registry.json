@@ -214,6 +214,11 @@
       "name": "Great Eastern Electric",
       "location": "Northern Poal, WO",
       "url": "https://lcw-sandbox.org"
+    },
+    "did:key:z6MkjnSvfzVN26TkHPdoMzGxSBpW7qHgXFDFuo4xcHZogey8": {
+      "name": "ABC Electric",
+      "location": "Northern Poal, WO",
+      "url": "https://lcw-sandbox.org"
     }
   }
 }
