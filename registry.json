@@ -1,7 +1,7 @@
 {
   "meta": {
     "created": "2022-10-27T17:57:31+00:00",
-    "updated": "2026-12-07T00:00:00+00:00"
+    "updated": "2026-12-10T15:29:00+00:00"
   },
   "registry": {
     "did:web:digitalcredentials.github.io:vc-test-fixtures:dids:legacy": {
@@ -219,6 +219,11 @@
       "name": "ABC Electric",
       "location": "Northern Poal, WO",
       "url": "https://lcw-sandbox.org"
+    },
+    "did:key:z6Mkke8moBSnmY17h4rD8Yz7usTjiXfthMxWGN9r64CA5XnL": {
+      "name": "Universidad de Atacama Test Issuer",
+      "location": "Copiapó, Chile",
+      "url": "https://cduda.website"
     }
   }
 }
